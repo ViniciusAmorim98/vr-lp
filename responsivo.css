@@ -1,0 +1,477 @@
+@media (max-width: 500px ) {
+    /* #dobra9{
+        display: none;
+    } */
+
+    @keyframes entrada {
+    0%{
+        right: 120%;
+        filter: blur(10px);
+    }
+
+    100%{
+        right: 0;
+        filter: blur(0);
+    }
+}
+
+
+    header{
+        background-image: url(img/bmb.png);
+        height: auto;
+        padding-top: 110px;
+        padding-bottom: 0;
+    }
+
+    .headerFlex{
+        flex-direction: column;
+    }
+
+    .headerTxt{
+        width: 100%;
+    }
+    .headerTxt button{
+        width: 100%;
+    }
+
+    h1{
+        font-size: 30px;
+        line-height: normal;
+        padding-left: 10px;
+    }
+
+    .headerImg{
+        width: 100%;
+        margin-top: 25px;
+    }
+    .headerImg img{
+        width: 100%;
+    }
+
+    /*dobra 2 --------------*/
+    #dobra2 h2{
+        font-size: 25px;
+    }
+
+    #dobra2 p{
+        font-size: 15px;
+    }
+    .caixaDobra2{
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .cardDobra2{
+        width: 100%;
+        height: auto;
+    }
+
+    #dobra2 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+
+    /*dobra 3-------------------------*/
+
+    .dobra3Flex{
+        flex-direction: column-reverse;
+    }
+
+    .dobra3Txt, .dobra3Img{
+        width: 100%;
+    }
+
+    .dobra3Img img{
+        width: 100%;
+    }
+
+    #dobra3 h2{
+        font-size: 25px;
+        margin-top: 15px;
+    }
+
+    #dobra3 button{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    /*dobra 4-------------------*/
+    #dobra4 h2{
+        font-size: 19px;
+    }
+
+    .caixaDobra4{
+        width: 100%;
+    }
+
+    .caixaDobra4cards{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .cardDobra4{
+        width: 100%;
+    }
+
+    #dobra4 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+    /**dobra 5-------------------------------------------*/
+    #dobra5{
+        background-image: url(img/d5.png);
+    }
+    #dobra5 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra5{
+        flex-direction: column;
+    }
+
+    .caixaDobra5cards{
+        width: 100%;
+        height: auto;
+    }
+
+    /*dobra6---------------*/
+
+    #dobra6 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra6{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .caixaDobra6cards{
+        width: 100%;
+    }
+
+    #dobra6 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+    /*dobra7 ----------------*/
+
+    #dobra7 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra7cards{
+        flex-direction: column;
+        border-left: 5px solid white;
+    }
+
+    #dobra7 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+    /*dobra 8-------------------*/
+
+    #dobra8 img{
+        width: 100%;
+    }
+
+    /*dobra 9-------------------------*/
+    #dobra9 h2{
+        font-size: 25px;
+    }
+    .dobra9Flex{
+        flex-direction: column;
+    }
+
+    .bioTxt{
+        width: 100%;
+    }
+
+    .bioImg{
+        display: none;
+    }
+
+    .bioImgCll{
+        display: block;
+    }
+
+    .bioImgCll img{
+        width: 100%;
+        border-radius: 25px;
+        margin-bottom: 15px;
+        
+    }
+
+    #dobra9 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+
+}
+
+/*------------------------------------------------------------*/
+
+@media (min-width: 501px) and (max-width:1000px){
+    @keyframes entrada {
+    0%{
+        right: 120%;
+        filter: blur(10px);
+    }
+
+    100%{
+        right: 0;
+        filter: blur(0);
+    }
+}
+
+
+    header{
+        background-image: url(img/bmb.png);
+        height: auto;
+        padding-top: 110px;
+        padding-bottom: 0;
+    }
+
+    .headerFlex{
+        flex-direction: column;
+    }
+
+    .headerTxt{
+        width: 100%;
+    }
+    .headerTxt button{
+        width: 100%;
+    }
+
+    h1{
+        font-size: 30px;
+        line-height: normal;
+        padding-left: 10px;
+    }
+
+    .headerImg{
+        width: 100%;
+        margin-top: 25px;
+    }
+    .headerImg img{
+        width: 100%;
+    }
+
+    /*dobra 2 --------------*/
+    #dobra2 h2{
+        font-size: 25px;
+    }
+
+    #dobra2 p{
+        font-size: 15px;
+    }
+    .caixaDobra2{
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .cardDobra2{
+        width: 100%;
+        height: auto;
+    }
+
+    #dobra2 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+
+    /*dobra 3-------------------------*/
+
+    .dobra3Flex{
+        flex-direction: column-reverse;
+    }
+
+    .dobra3Txt, .dobra3Img{
+        width: 100%;
+    }
+
+    .dobra3Img img{
+        width: 100%;
+    }
+
+    #dobra3 h2{
+        font-size: 25px;
+        margin-top: 15px;
+    }
+
+    #dobra3 button{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    /*dobra 4-------------------*/
+    #dobra4 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra4{
+        width: 100%;
+    }
+
+    .caixaDobra4cards{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .cardDobra4{
+        width: 100%;
+    }
+
+    #dobra4 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+
+    /**dobra 5-------------------------------------------*/
+    #dobra5{
+        background-image: url(img/d5.png);
+    }
+    #dobra5 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra5{
+        flex-direction: column;
+    }
+
+    .caixaDobra5cards{
+        width: 100%;
+        height: auto;
+    }
+
+    /*dobra6---------------*/
+
+    #dobra6 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra6{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .caixaDobra6cards{
+        width: 100%;
+    }
+
+    #dobra6 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+    /*dobra7 ----------------*/
+
+    #dobra7 h2{
+        font-size: 25px;
+    }
+
+    .caixaDobra7cards{
+        flex-direction: column;
+        border-left: 5px solid white;
+    }
+
+    #dobra7 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+
+    /*dobra 9-------------------------*/
+    #dobra9 h2{
+        font-size: 25px;
+    }
+    .dobra9Flex{
+        flex-direction: column;
+    }
+
+    .bioTxt{
+        width: 100%;
+    }
+
+    .bioImg{
+        display: none;
+    }
+
+    .bioImgCll{
+        display: block;
+    }
+
+    .bioImgCll img{
+        width: 100%;
+        border-radius: 25px;
+        margin-bottom: 15px;
+        
+    }
+
+    #dobra9 button{
+        position: static;
+        left: 0;
+        transform: translate(0);
+        width: 100%;
+    }
+}
+
+@media (min-width: 1001px) and (max-width:1500px){
+    h1{
+        font-size: 30px;
+        line-height: normal;
+    }
+
+    .cardDobra2{
+        height: 250px;
+    }
+
+    .cardDobra4{
+        width: 30%;
+    }
+
+    .caixaDobra4cards{
+        gap: 5%;
+    }
+
+    .caixaDobra5cards{
+        height: 390px;
+    }
+    
+}
+
+
+@media (min-width: 1501px) and (max-width:2500px){
+    .caixaDobra5cards{
+        height: auto;
+    }
+
+}
